@@ -32,14 +32,14 @@ Built and dogfooded by an actual guesthouse operator. 🏠
 ## Quick taste
 
 ```ts
-import { Beds24Client } from "beds24-sdk";
+import { Beds24Client } from "@sleepy-beds/beds24-sdk";
 
 const client = new Beds24Client({ refreshToken: process.env.BEDS24_REFRESH_TOKEN });
 const bookings = await client.getBookings({ arrivalFrom: "2026-06-01" });
 ```
 
 ```ts
-import { Beds24LineNotifier } from "beds24-line";
+import { Beds24LineNotifier } from "@sleepy-beds/beds24-line";
 
 const line = new Beds24LineNotifier({ channelAccessToken, to: groupId });
 await line.notify({ event: "booking_created", booking });
